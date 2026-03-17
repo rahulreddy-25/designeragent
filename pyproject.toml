@@ -1,0 +1,24 @@
+[project]
+name = "designeragent"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "rahulreddy-25", email = "rahul2000reddy@gmail.com" }
+]
+requires-python = ">=3.11"
+dependencies = [
+    "langchain-groq",
+    "langgraph",
+    "langchain-core",
+    "python-dotenv",
+]
+
+[build-system]
+requires = ["uv_build>=0.10.6,<0.11.0"]
+build-backend = "uv_build"
+
+[tool.uv.sources]
+
+[tool.uv]
+package = true
